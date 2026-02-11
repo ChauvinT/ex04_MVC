@@ -4,6 +4,11 @@ namespace ex04_MVC
     {
         public static void Main(string[] args)
         {
+
+
+            // .https://learn.microsoft.com/fr-fr/dotnet/api/system.security.cryptography.md5?view=net-8.0
+
+
             var builder = WebApplication.CreateBuilder(args);
 
             // Add services to the container.

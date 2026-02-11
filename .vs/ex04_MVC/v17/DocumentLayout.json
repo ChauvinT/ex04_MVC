@@ -3,16 +3,52 @@
   "WorkspaceRootPath": "C:\\Users\\thomas.chauvin\\Documents\\Fortil\\formation_C#\\ex04_MVC\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{BC6025B7-EE8C-4608-990F-FE1201360C7E}|ex04_MVC\\ex04_MVC.csproj|c:\\users\\thomas.chauvin\\documents\\fortil\\formation_c#\\ex04_mvc\\ex04_mvc\\models\\warehousecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC6025B7-EE8C-4608-990F-FE1201360C7E}|ex04_MVC\\ex04_MVC.csproj|solutionrelative:ex04_mvc\\models\\warehousecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC6025B7-EE8C-4608-990F-FE1201360C7E}|ex04_MVC\\ex04_MVC.csproj|c:\\users\\thomas.chauvin\\documents\\fortil\\formation_c#\\ex04_mvc\\ex04_mvc\\service\\warehouseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC6025B7-EE8C-4608-990F-FE1201360C7E}|ex04_MVC\\ex04_MVC.csproj|solutionrelative:ex04_mvc\\service\\warehouseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC6025B7-EE8C-4608-990F-FE1201360C7E}|ex04_MVC\\ex04_MVC.csproj|c:\\users\\thomas.chauvin\\documents\\fortil\\formation_c#\\ex04_mvc\\ex04_mvc\\controllers\\warehousecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC6025B7-EE8C-4608-990F-FE1201360C7E}|ex04_MVC\\ex04_MVC.csproj|solutionrelative:ex04_mvc\\controllers\\warehousecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC6025B7-EE8C-4608-990F-FE1201360C7E}|ex04_MVC\\ex04_MVC.csproj|c:\\users\\thomas.chauvin\\documents\\fortil\\formation_c#\\ex04_mvc\\ex04_mvc\\models\\entrepot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC6025B7-EE8C-4608-990F-FE1201360C7E}|ex04_MVC\\ex04_MVC.csproj|solutionrelative:ex04_mvc\\models\\entrepot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{BC6025B7-EE8C-4608-990F-FE1201360C7E}|ex04_MVC\\ex04_MVC.csproj|c:\\users\\thomas.chauvin\\documents\\fortil\\formation_c#\\ex04_mvc\\ex04_mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BC6025B7-EE8C-4608-990F-FE1201360C7E}|ex04_MVC\\ex04_MVC.csproj|solutionrelative:ex04_mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BC6025B7-EE8C-4608-990F-FE1201360C7E}|ex04_MVC\\ex04_MVC.csproj|c:\\users\\thomas.chauvin\\documents\\fortil\\formation_c#\\ex04_mvc\\ex04_mvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{BC6025B7-EE8C-4608-990F-FE1201360C7E}|ex04_MVC\\ex04_MVC.csproj|solutionrelative:ex04_mvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{BC6025B7-EE8C-4608-990F-FE1201360C7E}|ex04_MVC\\ex04_MVC.csproj|c:\\users\\thomas.chauvin\\documents\\fortil\\formation_c#\\ex04_mvc\\ex04_mvc\\views\\warehouse\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC6025B7-EE8C-4608-990F-FE1201360C7E}|ex04_MVC\\ex04_MVC.csproj|solutionrelative:ex04_mvc\\views\\warehouse\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BC6025B7-EE8C-4608-990F-FE1201360C7E}|ex04_MVC\\ex04_MVC.csproj|c:\\users\\thomas.chauvin\\documents\\fortil\\formation_c#\\ex04_mvc\\ex04_mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BC6025B7-EE8C-4608-990F-FE1201360C7E}|ex04_MVC\\ex04_MVC.csproj|solutionrelative:ex04_mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{BC6025B7-EE8C-4608-990F-FE1201360C7E}|ex04_MVC\\ex04_MVC.csproj|c:\\users\\thomas.chauvin\\documents\\fortil\\formation_c#\\ex04_mvc\\ex04_mvc\\views\\warehouse\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC6025B7-EE8C-4608-990F-FE1201360C7E}|ex04_MVC\\ex04_MVC.csproj|solutionrelative:ex04_mvc\\views\\warehouse\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC6025B7-EE8C-4608-990F-FE1201360C7E}|ex04_MVC\\ex04_MVC.csproj|c:\\users\\thomas.chauvin\\documents\\fortil\\formation_c#\\ex04_mvc\\ex04_mvc\\views\\shared\\_warehouseform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC6025B7-EE8C-4608-990F-FE1201360C7E}|ex04_MVC\\ex04_MVC.csproj|solutionrelative:ex04_mvc\\views\\shared\\_warehouseform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC6025B7-EE8C-4608-990F-FE1201360C7E}|ex04_MVC\\ex04_MVC.csproj|c:\\users\\thomas.chauvin\\documents\\fortil\\formation_c#\\ex04_mvc\\ex04_mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC6025B7-EE8C-4608-990F-FE1201360C7E}|ex04_MVC\\ex04_MVC.csproj|solutionrelative:ex04_mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC6025B7-EE8C-4608-990F-FE1201360C7E}|ex04_MVC\\ex04_MVC.csproj|c:\\users\\thomas.chauvin\\documents\\fortil\\formation_c#\\ex04_mvc\\ex04_mvc\\data\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC6025B7-EE8C-4608-990F-FE1201360C7E}|ex04_MVC\\ex04_MVC.csproj|solutionrelative:ex04_mvc\\data\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC6025B7-EE8C-4608-990F-FE1201360C7E}|ex04_MVC\\ex04_MVC.csproj|c:\\users\\thomas.chauvin\\documents\\fortil\\formation_c#\\ex04_mvc\\ex04_mvc\\views\\warehouse\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC6025B7-EE8C-4608-990F-FE1201360C7E}|ex04_MVC\\ex04_MVC.csproj|solutionrelative:ex04_mvc\\views\\warehouse\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC6025B7-EE8C-4608-990F-FE1201360C7E}|ex04_MVC\\ex04_MVC.csproj|c:\\users\\thomas.chauvin\\documents\\fortil\\formation_c#\\ex04_mvc\\ex04_mvc\\views\\warehouse\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC6025B7-EE8C-4608-990F-FE1201360C7E}|ex04_MVC\\ex04_MVC.csproj|solutionrelative:ex04_mvc\\views\\warehouse\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,46 +58,164 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 7,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\thomas.chauvin\\Documents\\Fortil\\formation_C#\\ex04_MVC\\ex04_MVC\\Views\\Warehouse\\Create.cshtml",
+              "RelativeDocumentMoniker": "ex04_MVC\\Views\\Warehouse\\Create.cshtml",
+              "ToolTip": "C:\\Users\\thomas.chauvin\\Documents\\Fortil\\formation_C#\\ex04_MVC\\ex04_MVC\\Views\\Warehouse\\Create.cshtml",
+              "RelativeToolTip": "ex04_MVC\\Views\\Warehouse\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T09:56:04.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_WarehouseForm.cshtml",
+              "DocumentMoniker": "C:\\Users\\thomas.chauvin\\Documents\\Fortil\\formation_C#\\ex04_MVC\\ex04_MVC\\Views\\Shared\\_WarehouseForm.cshtml",
+              "RelativeDocumentMoniker": "ex04_MVC\\Views\\Shared\\_WarehouseForm.cshtml",
+              "ToolTip": "C:\\Users\\thomas.chauvin\\Documents\\Fortil\\formation_C#\\ex04_MVC\\ex04_MVC\\Views\\Shared\\_WarehouseForm.cshtml",
+              "RelativeToolTip": "ex04_MVC\\Views\\Shared\\_WarehouseForm.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T09:55:33.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\thomas.chauvin\\Documents\\Fortil\\formation_C#\\ex04_MVC\\ex04_MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ex04_MVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\thomas.chauvin\\Documents\\Fortil\\formation_C#\\ex04_MVC\\ex04_MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ex04_MVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T09:54:46.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DbContext.cs",
+              "DocumentMoniker": "C:\\Users\\thomas.chauvin\\Documents\\Fortil\\formation_C#\\ex04_MVC\\ex04_MVC\\Data\\DbContext.cs",
+              "RelativeDocumentMoniker": "ex04_MVC\\Data\\DbContext.cs",
+              "ToolTip": "C:\\Users\\thomas.chauvin\\Documents\\Fortil\\formation_C#\\ex04_MVC\\ex04_MVC\\Data\\DbContext.cs",
+              "RelativeToolTip": "ex04_MVC\\Data\\DbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T09:29:15.569Z"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\thomas.chauvin\\Documents\\Fortil\\formation_C#\\ex04_MVC\\ex04_MVC\\Program.cs",
-              "RelativeDocumentMoniker": "ex04_MVC\\Program.cs",
-              "ToolTip": "C:\\Users\\thomas.chauvin\\Documents\\Fortil\\formation_C#\\ex04_MVC\\ex04_MVC\\Program.cs",
-              "RelativeToolTip": "ex04_MVC\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAABIAAAAAAAAAA==",
+              "Title": "WarehouseContext.cs",
+              "DocumentMoniker": "C:\\Users\\thomas.chauvin\\Documents\\Fortil\\formation_C#\\ex04_MVC\\ex04_MVC\\Models\\WarehouseContext.cs",
+              "RelativeDocumentMoniker": "ex04_MVC\\Models\\WarehouseContext.cs",
+              "ToolTip": "C:\\Users\\thomas.chauvin\\Documents\\Fortil\\formation_C#\\ex04_MVC\\ex04_MVC\\Models\\WarehouseContext.cs",
+              "RelativeToolTip": "ex04_MVC\\Models\\WarehouseContext.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAgwEUAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-14T16:11:46.923Z",
+              "WhenOpened": "2026-01-27T08:21:44.325Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\thomas.chauvin\\Documents\\Fortil\\formation_C#\\ex04_MVC\\ex04_MVC\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "ex04_MVC\\Views\\Home\\Index.cshtml",
-              "ToolTip": "C:\\Users\\thomas.chauvin\\Documents\\Fortil\\formation_C#\\ex04_MVC\\ex04_MVC\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "ex04_MVC\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-14T16:10:54.043Z",
-              "EditorCaption": ""
+              "Title": "WarehouseService.cs",
+              "DocumentMoniker": "C:\\Users\\thomas.chauvin\\Documents\\Fortil\\formation_C#\\ex04_MVC\\ex04_MVC\\Service\\WarehouseService.cs",
+              "RelativeDocumentMoniker": "ex04_MVC\\Service\\WarehouseService.cs",
+              "ToolTip": "C:\\Users\\thomas.chauvin\\Documents\\Fortil\\formation_C#\\ex04_MVC\\ex04_MVC\\Service\\WarehouseService.cs",
+              "RelativeToolTip": "ex04_MVC\\Service\\WarehouseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T09:21:38.49Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\thomas.chauvin\\Documents\\Fortil\\formation_C#\\ex04_MVC\\ex04_MVC\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "ex04_MVC\\Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\thomas.chauvin\\Documents\\Fortil\\formation_C#\\ex04_MVC\\ex04_MVC\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "ex04_MVC\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Title": "WarehouseController.cs",
+              "DocumentMoniker": "C:\\Users\\thomas.chauvin\\Documents\\Fortil\\formation_C#\\ex04_MVC\\ex04_MVC\\Controllers\\WarehouseController.cs",
+              "RelativeDocumentMoniker": "ex04_MVC\\Controllers\\WarehouseController.cs",
+              "ToolTip": "C:\\Users\\thomas.chauvin\\Documents\\Fortil\\formation_C#\\ex04_MVC\\ex04_MVC\\Controllers\\WarehouseController.cs",
+              "RelativeToolTip": "ex04_MVC\\Controllers\\WarehouseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-14T15:55:18.354Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-27T09:15:33.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\thomas.chauvin\\Documents\\Fortil\\formation_C#\\ex04_MVC\\ex04_MVC\\Views\\Warehouse\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ex04_MVC\\Views\\Warehouse\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\thomas.chauvin\\Documents\\Fortil\\formation_C#\\ex04_MVC\\ex04_MVC\\Views\\Warehouse\\Edit.cshtml",
+              "RelativeToolTip": "ex04_MVC\\Views\\Warehouse\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T09:56:09.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\thomas.chauvin\\Documents\\Fortil\\formation_C#\\ex04_MVC\\ex04_MVC\\Views\\Warehouse\\Index.cshtml",
+              "RelativeDocumentMoniker": "ex04_MVC\\Views\\Warehouse\\Index.cshtml",
+              "ToolTip": "C:\\Users\\thomas.chauvin\\Documents\\Fortil\\formation_C#\\ex04_MVC\\ex04_MVC\\Views\\Warehouse\\Index.cshtml",
+              "RelativeToolTip": "ex04_MVC\\Views\\Warehouse\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T10:04:41.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Entrepot.cs",
+              "DocumentMoniker": "C:\\Users\\thomas.chauvin\\Documents\\Fortil\\formation_C#\\ex04_MVC\\ex04_MVC\\Models\\Entrepot.cs",
+              "RelativeDocumentMoniker": "ex04_MVC\\Models\\Entrepot.cs",
+              "ToolTip": "C:\\Users\\thomas.chauvin\\Documents\\Fortil\\formation_C#\\ex04_MVC\\ex04_MVC\\Models\\Entrepot.cs",
+              "RelativeToolTip": "ex04_MVC\\Models\\Entrepot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T08:13:17.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\thomas.chauvin\\Documents\\Fortil\\formation_C#\\ex04_MVC\\ex04_MVC\\Program.cs",
+              "RelativeDocumentMoniker": "ex04_MVC\\Program.cs",
+              "ToolTip": "C:\\Users\\thomas.chauvin\\Documents\\Fortil\\formation_C#\\ex04_MVC\\ex04_MVC\\Program.cs",
+              "RelativeToolTip": "ex04_MVC\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T16:11:46.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\thomas.chauvin\\Documents\\Fortil\\formation_C#\\ex04_MVC\\ex04_MVC\\Views\\Warehouse\\Details.cshtml",
+              "RelativeDocumentMoniker": "ex04_MVC\\Views\\Warehouse\\Details.cshtml",
+              "ToolTip": "C:\\Users\\thomas.chauvin\\Documents\\Fortil\\formation_C#\\ex04_MVC\\ex04_MVC\\Views\\Warehouse\\Details.cshtml",
+              "RelativeToolTip": "ex04_MVC\\Views\\Warehouse\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T08:12:24.94Z"
             }
           ]
         }

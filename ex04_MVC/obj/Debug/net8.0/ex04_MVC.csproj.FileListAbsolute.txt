@@ -31,3 +31,4 @@ C:\Users\thomas.chauvin\Documents\Fortil\formation_C#\ex04_MVC\ex04_MVC\obj\Debu
 C:\Users\thomas.chauvin\Documents\Fortil\formation_C#\ex04_MVC\ex04_MVC\obj\Debug\net8.0\ex04_MVC.pdb
 C:\Users\thomas.chauvin\Documents\Fortil\formation_C#\ex04_MVC\ex04_MVC\obj\Debug\net8.0\ex04_MVC.genruntimeconfig.cache
 C:\Users\thomas.chauvin\Documents\Fortil\formation_C#\ex04_MVC\ex04_MVC\obj\Debug\net8.0\ref\ex04_MVC.dll
+C:\Users\thomas.chauvin\Documents\Fortil\formation_C#\ex04_MVC\ex04_MVC\obj\Debug\net8.0\ex04_MVC.sourcelink.json
